@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div id="first">
+            first
+            <div id="second">
+                second
+                <div id="third">
+                    third
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        document.getElementById('first').addEventListener('click',(e)=>{
+            e.stopPropagation()
+            console.log('first');
+        },true)
+        document.getElementById('second').addEventListener('click',()=>{
+            console.log('second');
+        },true)
+        document.getElementById('third').addEventListener('click',()=>{
+            console.log('third');
+        },true)
+    </script>
+</body>
+</html>
